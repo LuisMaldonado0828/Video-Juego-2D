@@ -8,12 +8,18 @@ import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
  */
 public class Contenedor extends Actor
 {
-    /**
-     * Act - do whatever the Contenedor wants to do. This method is called whenever
-     * the 'Act' or 'Run' button gets pressed in the environment.
-     */
-    public void act()
-    {
-        // Add your action code here.
+    private String tipo;
+    
+    public Contenedor(){
+        this.tipo = "Organico";
     }
+    
+    public String getTipo(){
+        return this.tipo;
+    }
+    
+   public void setTipo(String nuevoTipo){
+    this.tipo = nuevoTipo;
+    }
+    
 }
